@@ -1,0 +1,6 @@
+title: OpenJCK Cloud
+description: The observability and reliability runtime for autonomous AI agent systems. Features OpenJCK Protocol v1, Claude-powered AI Fix for root cause analysis, a multi-agent grid view, and a real-time dashboard with SSE updates.
+image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80
+url: https://github.com/RavaniRoshan/openjck-cloud
+tags: ["AI Agents", "Cloud", "Observability", "TypeScript"]
+date: "2024"

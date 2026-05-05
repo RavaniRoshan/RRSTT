@@ -1,0 +1,6 @@
+title: ZERO-COMP
+description: Enterprise-grade solar weather API platform powered by NASA-IBM's Surya-1.0 transformer model. Exposes predictive intelligence through RESTful APIs, WebSocket alerts, and a Next.js analytical dashboard. Built with FastAPI, Supabase, and Hugging Face Transformers, deployed on Vercel and Railway/Fly.io with Docker.
+image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80
+url: https://github.com/RavaniRoshan
+tags: ["API", "ML", "Next.js", "Python"]
+date: "2025"

@@ -1,0 +1,228 @@
+seo:
+  title: "Roshan Ravani - Product Builder"
+  description: "Roshan Ravani builds AI-native products, developer tools, and full-stack systems with a product-first mindset."
+title: "roshan ravani"
+description: "I build AI-native products, developer tools, and web systems that turn complex workflows into something clear, usable, and production-ready."
+profile:
+  name: "roshan ravani"
+  headline: "product builder building ai systems and full-stack products"
+  location: "ahmedabad, gujarat, india"
+  intro: "I build AI-native products, developer tools, and web systems that turn complex workflows into something clear, usable, and production-ready."
+  resumeHref: "/resume/roshan-ravani-resume-2026.pdf"
+  about:
+    - "I am an AI engineer and full-stack developer with a strong product instinct. My work sits at the intersection of agentic systems, retrieval pipelines, developer tooling, and product execution."
+    - "Alongside my B.Tech in computer science engineering at Silver Oak University, I work on open-source products, technical community initiatives with GDG Ahmedabad, and practical systems that are meant to ship, scale, and stay legible."
+  currentFocus:
+    - "openjck - a local-first debugger for ai agent loops with timeline traces and failure intelligence"
+    - "zero-comp - a solar weather intelligence platform for real-time flare prediction and operational risk reduction"
+    - "commitboy - an automated changelog pipeline that turns raw commits into release-ready notes"
+    - "product patterns for agentic ai, rag systems, and developer-facing workflows"
+  socials:
+    - label: "github"
+      href: "https://github.com/RavaniRoshan"
+      brandDomain: "github.com"
+      iconMode: "brandfetch"
+    - label: "linkedin"
+      href: "https://www.linkedin.com/in/roshan-ravani-3a79882a3/"
+      brandDomain: "linkedin.com"
+      iconMode: "brandfetch"
+    - label: "x"
+      href: "https://x.com/RoshanAIs"
+      brandDomain: "x.com"
+      iconMode: "brandfetch"
+    - label: "instagram"
+      href: "https://www.instagram.com/ravaniroshan_11/"
+      brandDomain: "instagram.com"
+      iconMode: "brandfetch"
+    - label: "email"
+      href: "mailto:ravaniroshansingh@gmail.com"
+      iconMode: "text"
+  stats:
+    - value: "1200+"
+      label: "commits"
+    - value: "8"
+      label: "ai models fine-tuned"
+    - value: "3"
+      label: "hackathons won"
+  skills:
+    - title: "product + systems"
+      items:
+        - "product strategy"
+        - "system architecture"
+        - "ux-minded implementation"
+        - "developer tooling"
+    - title: "ai + agents"
+      items:
+        - "agentic ai"
+        - "rag"
+        - "llm orchestration"
+        - "evaluation loops"
+        - "prompt design"
+    - title: "frontend + backend"
+      items:
+        - "react"
+        - "next.js"
+        - "typescript"
+        - "python"
+        - "fastapi"
+        - "postgresql"
+    - title: "cloud + delivery"
+      items:
+        - "docker"
+        - "aws"
+        - "vercel"
+        - "supabase"
+        - "git"
+        - "production docs"
+  updates:
+    - date: "mar 2026"
+      text: "openjck v0.2.1 shipped with a live dashboard, trace drill-down, and failure intelligence."
+      href: "/news/openjck"
+      internal: true
+    - date: "mar 2026"
+      text: "completed claude code in action, claude 101, and ai fluency certifications from anthropic."
+    - date: "2025-2026"
+      text: "continued building zero-comp and commitboy while deepening product work around ai-native systems."
+      href: "/works"
+      internal: true
+  certifications:
+    - title: "Claude 101"
+      issuer: "Anthropic"
+      issued: "Mar 2026"
+      featured: true
+      skills: ["anthropic claude"]
+      issuerDomain: "anthropic.com"
+    - title: "AI Fluency Framework & Foundations"
+      issuer: "Anthropic"
+      issued: "Mar 2026"
+      featured: true
+      skills: ["ai fluency"]
+      issuerDomain: "anthropic.com"
+    - title: "AI Fluency for Students"
+      issuer: "Anthropic"
+      issued: "Mar 2026"
+      href: "https://verify.skilljar.com/c/e7nj6fioewnu"
+      featured: true
+      skills: ["ai fluency", "anthropic"]
+      issuerDomain: "anthropic.com"
+    - title: "Claude Code in Action"
+      issuer: "Anthropic"
+      issued: "Mar 2026"
+      href: "https://verify.skilljar.com/c/e6gqnx8xn2w5"
+      featured: true
+      skills: ["anthropic claude", "developer tools"]
+      issuerDomain: "anthropic.com"
+    - title: "Transformer Models and BERT Model"
+      issuer: "Google"
+      issued: "Mar 2026"
+      featured: true
+      skills: ["transformer models", "bert"]
+      issuerDomain: "google.com"
+    - title: "Responsible AI for Developers: Privacy & Safety"
+      issuer: "Google"
+      issued: "Jan 2026"
+      href: "https://www.skills.google/public_profiles/66247599-bda3-4997-a75c-5146258d420d/badges/21419557"
+      skills: ["responsible ai", "privacy"]
+      issuerDomain: "google.com"
+    - title: "Machine Learning Operations (MLOps) for Generative AI"
+      issuer: "Google"
+      issued: "Dec 2025"
+      href: "https://www.skills.google/public_profiles/66247599-bda3-4997-a75c-5146258d420d/badges/21227335"
+      skills: ["mlops", "generative ai"]
+      issuerDomain: "google.com"
+    - title: "Building toward Computer Use with Anthropic"
+      issuer: "DeepLearning.AI"
+      issued: "Mar 2025"
+      href: "https://learn.deeplearning.ai/accomplishments/6b5022b3-80b5-401c-9a7d-c407188b103a"
+      skills: ["ai", "anthropic", "llm"]
+      issuerDomain: "deeplearning.ai"
+    - title: "AI Agents in LangGraph"
+      issuer: "DeepLearning.AI"
+      issued: "2024"
+      href: "https://learn.deeplearning.ai/accomplishments/ebe94656-8e70-4b8e-afd0-384d7046c9c6"
+      skills: ["agents"]
+      issuerDomain: "deeplearning.ai"
+    - title: "Building AI Browser Agents"
+      issuer: "DeepLearning.AI"
+      issued: "2024"
+      href: "https://learn.deeplearning.ai/accomplishments/4ad74d27-d86f-4a31-a9f8-71692b72e2e7"
+      skills: ["ai agents"]
+      issuerDomain: "deeplearning.ai"
+    - title: "Finetuning Large Language Models"
+      issuer: "DeepLearning.AI"
+      issued: "2024"
+      href: "https://learn.deeplearning.ai/accomplishments/06e5affd-51ae-4932-bcb4-767f94bc926c"
+      skills: ["fine tuning", "llm"]
+      issuerDomain: "deeplearning.ai"
+    - title: "LangChain for LLM Application Development"
+      issuer: "DeepLearning.AI"
+      issued: "2024"
+      href: "https://learn.deeplearning.ai/accomplishments/06d9afa2-4db9-4085-a8e9-b81c1b7dc343"
+      skills: ["langchain", "llm"]
+      issuerDomain: "deeplearning.ai"
+    - title: "Agent Communication Protocol (ACP)"
+      issuer: "DeepLearning.AI"
+      issued: "2024"
+      href: "https://learn.deeplearning.ai/accomplishments/4e46f175-9b1d-4605-bd4b-17003928e532"
+      skills: ["ai"]
+      issuerDomain: "deeplearning.ai"
+projects:
+  - title: "OpenJCK"
+    period: "2024 - Present"
+    description: "Local-first visual debugging for AI agent loops, with trace timelines, root-cause analysis, token tracking, and a zero-config Python plus Node workflow."
+    longDescription: "OpenJCK helps developers inspect what an agent did, why it failed, and where recovery broke down without sending traces to the cloud."
+    tags: ["oss", "ai", "product"]
+    href: "https://github.com/RavaniRoshan/openjck"
+    featured: true
+    highlights:
+      - "Python instrumentation plus an npm viewer that share the same local trace store"
+      - "Failure intelligence engine with root-cause and recovery-point analysis"
+      - "Designed for raw Python agents and framework-based agent stacks"
+    secondaryLink:
+      label: "read the feature note"
+      href: "/news/openjck"
+  - title: "WinScript MCP"
+    period: "2025 - Present"
+    description: "A Windows-native automation API, packaged as an MCP server, that gives AI agents the same system-level desktop control that AppleScript gives on macOS."
+    longDescription: "WinScript is a state-aware, replayable, audited Windows automation server for AI agents. It wraps 4 fragmented Windows automation primitives — UI Automation, COM, Win32, and OCR — into a single MCP server that any agent can call."
+    tags: ["oss", "ai", "product"]
+    href: "https://github.com/RavaniRoshan/winscript-mcp"
+    featured: true
+    highlights:
+      - "Five-layer selector fallback chain for reliable UI automation"
+      - "State diffing after every action with full audit logs"
+      - "Workflow recorder and replay with semantic intent layer"
+  - title: "Commitboy"
+    period: "2024 - Present"
+    description: "An automated changelog product that turns commit history into polished release notes with Groq-powered summarization and GitHub-native delivery."
+    longDescription: "Commitboy removes manual changelog work by parsing commits, summarizing updates, and committing release-ready notes directly into the repo workflow."
+    tags: ["product", "oss"]
+    href: "https://github.com/RavaniRoshan/commitboy"
+    featured: true
+    highlights:
+      - "Built on Next.js 14, Groq, Vercel, and GitHub App workflows"
+      - "Designed around push-to-main automation"
+testimonials: []
+faq:
+  title: "Frequently Asked Questions"
+  description: "Common questions about my process and services."
+  categories:
+    - title: "Services & Process"
+      questions:
+        - label: "What services do you offer?"
+          content: "I specialize in AI-native product development, full-stack systems, and developer tooling. This includes agentic AI systems, RAG pipelines, retrieval systems, backend APIs, frontend applications, and product execution with a focus on production readiness."
+        - label: "What is your development process like?"
+          content: "My process is iterative and product-focused: Problem Discovery, Architecture & Tech Selection, Implementation with observability, Testing & Evaluation, and Deployment & Documentation. I emphasize working systems over documentation-heavy handoffs."
+        - label: "Do you work with startups?"
+          content: "Absolutely. I enjoy helping early-stage startups build technical MVPs, AI prototypes, and production-ready systems. I can adapt my workflow to fast-moving environments and often work directly with founders."
+    - title: "AI & Technical"
+      questions:
+        - label: "Which AI frameworks do you use?"
+          content: "I work with a range of AI tooling depending on the need: LangChain/LangGraph for agent orchestration, FastAPI for serving models, Transformers (Hugging Face) for fine-tuning, and custom Python pipelines for retrieval. I choose based on the problem, not the hype."
+        - label: "How do you approach evaluation?"
+          content: "Evaluation is part of the build. I design test harnesses, golden datasets, and automated scoring loops early. For AI systems, I track latency, cost, accuracy, and recall. For UI work, I focus on usability and performance."
+        - label: "What's your deployment experience?"
+          content: "I deploy on Vercel, AWS (EC2, Lambda, ECS), and Fly.io depending on the workload. I'm comfortable with Docker, CI/CD pipelines, monitoring, and rollback strategies."
+blog:
+  title: "Latest Articles"
+  description: "Product notes, release highlights, and deeper stories behind the things I'm building."

@@ -1,0 +1,6 @@
+title: WinScript-lang
+description: The open scripting language for Windows automation. Designed so AI agents and humans can automate any Windows application using natural, readable syntax. Features an Interactive REPL, CLI, VSCode Extension & Language Server, and Microsoft Excel COM Integration.
+image: https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80
+url: https://github.com/RavaniRoshan/winscript-lang
+tags: ["Programming Language", "Windows Automation", "VSCode", "TypeScript"]
+date: "2024"

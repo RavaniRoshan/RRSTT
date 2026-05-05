@@ -1,0 +1,6 @@
+title: AgentTrace
+description: Open-source agent observability and debugging tool. A local-first visual debugger for AI agent loops published as a dual-package system (pip install agentrace & npx @ravaniroshan/agentrace). Features decorator-based instrumentation primitives for tracing prompts, token counts, costs, and errors across LangChain, CrewAI, LlamaIndex, AutoGen, and Smolagents.
+image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80
+url: https://github.com/RavaniRoshan/agentrace
+tags: ["AI Agents", "Observability", "Python", "Debugging"]
+date: "2025"

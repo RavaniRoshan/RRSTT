@@ -1,0 +1,6 @@
+title: OpenJCK
+description: An agent workflow visual debugging tool. It acts as an observability and reliability runtime for autonomous AI agent systems. Provides a timeline view and step inspector to trace LLM and tool calls, automatically identifying root causes of agent failures.
+image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80
+url: https://github.com/RavaniRoshan/openjck
+tags: ["AI Agents", "Debugging", "Observability", "TypeScript"]
+date: "2024"
