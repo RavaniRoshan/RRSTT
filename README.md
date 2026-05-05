@@ -1,62 +1,71 @@
-# Nuxt Portfolio Template
+# Roshan Ravani Portfolio
 
-[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
+Personal portfolio website showcasing my work as an AI Engineer and Full-Stack Developer.
 
-Use this template to create your own portfolio with [Nuxt UI](https://ui.nuxt.com).
+## About
 
-- [Live demo](https://portfolio-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/docs/getting-started/installation/nuxt)
+I'm a Computer Science Engineering undergraduate specializing in agentic AI, LLM systems, and production-grade full-stack infrastructure. I'm the author of [AgentTrace](https://github.com/RavaniRoshan/agentrace) — an open-source agent observability tool.
 
-<a href="https://portfolio-template.nuxt.dev/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ui.nuxt.com/assets/templates/nuxt/portfolio-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://ui.nuxt.com/assets/templates/nuxt/portfolio-light.png">
-    <img alt="Nuxt Portfolio Template" src="https://ui.nuxt.com/assets/templates/nuxt/portfolio-light.png">
-  </picture>
-</a>
+## Tech Stack
 
-## Quick Start
+- **Framework**: Nuxt 4 with Nuxt UI
+- **Styling**: Tailwind CSS with custom theme
+- **Content**: Nuxt Content
+- **Fonts**: Inter, Merriweather, JetBrains Mono
+- **Deployment**: Static site generation
 
-```bash [Terminal]
-npm create nuxt@latest -- -t ui/portfolio
-```
+## Features
 
-## Deploy your own
+- 🌙 Dark/Light mode toggle with view transitions
+- 📄 Interactive resume with copy-to-clipboard and Ask AI links
+- 🎯 Project showcase with GitHub links
+- 📱 Responsive design
+- ✨ Page transitions with blur-to-clear effect
+- 🖨️ Print-friendly resume
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=portfolio&repository-url=https%3A%2F%2Fgithub.com%2Fnuxt-ui-templates%2Fportfolio&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fportfolio-dark.png&demo-url=https%3A%2F%2Fportfolio-template.nuxt.dev%2F&demo-title=Nuxt%20Portfolio%20Template&demo-description=A%20sleek%20portfolio%20template%20to%20showcase%20your%20work%2C%20skills%20and%20blog%20powered%20by%20Nuxt%20Content.)
+## Pages
 
-## Setup
+- `/` - Home page with hero, about, projects
+- `/works` - Project showcase
+- `/news` - Blog/updates
+- `/resume` - Interactive resume
 
-Make sure to install the dependencies:
+## Getting Started
 
+Install dependencies:
 ```bash
 pnpm install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
+Development server:
 ```bash
 pnpm dev
 ```
 
-## Production
-
-Build the application for production:
-
+Build for production:
 ```bash
 pnpm build
 ```
 
-Locally preview production build:
-
+Preview production build:
 ```bash
-pnpm preview
+pnpm serve .output/public
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Projects
 
-## Renovate integration
+- **OpenJCK Cloud** - Observability runtime for AI agents
+- **WinScript AI** - Natural language scripting for Windows
+- **AgentTrace** - Agent observability & debugging tool
+- **AXIOM-ONE** - Research-grade reasoning system
+- **ZERO-COMP** - Solar weather API
+- **Open PDF** - Chrome extension for PDF reading
 
-Install [Renovate GitHub app](https://github.com/apps/renovate/installations/select_target) on your repository and you are good to go.
+## Connect
+
+- GitHub: [github.com/RavaniRoshan](https://github.com/RavaniRoshan)
+- Email: ravaniroshansingh@gmail.com
+
+## License
+
+MIT License - see LICENSE file.
